@@ -1,4 +1,4 @@
-# Skills Claude Code — deux kits
+# Skills Claude Code — trois kits
 
 ## Installer en une commande
 
@@ -14,7 +14,12 @@ curl -fsSL https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main
 curl -fsSL https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.sh | bash -s -- site
 ```
 
-**Les deux** : remplacez `android` par `tout`.
+**Kit Idées**
+```bash
+curl -fsSL https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.sh | bash -s -- idees
+```
+
+**Tous les kits** : remplacez `android` par `tout`.
 
 Windows (PowerShell) :
 ```powershell
@@ -62,6 +67,23 @@ Pour faire évoluer un site statique avec Claude Code en dépensant le moins de 
 | `/fix` | Corrige un bug avec la plus petite modif | `/fix le bouton déborde sur mobile` |
 | `/publier` | Prépare une pull request prête à fusionner | `/publier` |
 | `/question` | Répond sans toucher au code | `/question combien d'applis ?` |
+
+## Kit Idées
+
+Une seule commande, `/idea`, pour trouver des idées d'applis et de logiciels originales et réalisables, puis les transformer en cahier des charges.
+
+| Exemple | Résultat |
+|---|---|
+| `/idea all` | 12 idées : une par plateforme (Android, iOS, Windows, Mac, Linux, web, extension, terminal, jeu, IA, bot, montre) |
+| `/idea android` | 5 idées d'applis Android |
+| `/idea jeu facile 3` | 3 jeux faisables en un week-end |
+| `/idea web sans-serveur argent` | sites sans serveur qui peuvent rapporter |
+| `/idea extension vie privée` | extensions de navigateur sur un thème |
+| `/idea approfondir 2` | cahier des charges complet de l'idée n° 2 |
+| `/idea garder 2` | note l'idée dans `IDEES.md` |
+| `/idea complement` | idées qui complètent le projet ouvert |
+
+Plateformes : `all`, `android`, `ios`, `mobile`, `windows`, `mac`, `linux`, `pc`, `web`, `pwa`, `extension`, `cli`, `jeu`, `ia`, `bot`, `widget`, `montre`, `tv`, `auto`, `plugin`, `dev`, `domotique`, `api`, `saas`. Filtres : `facile`, `moyen`, `ambitieux`, `hors-ligne`, `sans-serveur`, `gratuit`, `open-source`, `argent`, `niche`, `fun`, un nombre. Tout autre mot est pris comme thème.
 
 ## Structure
 

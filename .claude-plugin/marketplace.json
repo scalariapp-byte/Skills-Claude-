@@ -1,6 +1,8 @@
 {
   "name": "scalari-skills",
-  "owner": { "name": "scalariapp-byte" },
+  "owner": {
+    "name": "scalariapp-byte"
+  },
   "plugins": [
     {
       "name": "site-eco",
@@ -11,6 +13,11 @@
       "name": "appli-android",
       "source": "./kits/appli-android",
       "description": "Kit Appli Android : /release, /verif-android, /audit-permissions, /audit-securite-fichiers, /captures, /aide-integree."
+    },
+    {
+      "name": "idees",
+      "source": "./kits/idees",
+      "description": "Kit Idées : /idea all, /idea android, /idea jeu facile… et /idea approfondir <n>."
     }
   ]
 }

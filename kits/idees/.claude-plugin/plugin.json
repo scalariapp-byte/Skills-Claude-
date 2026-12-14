@@ -1,0 +1,7 @@
+{
+  "name": "idees",
+  "version": "1.0.0",
+  "description": "Kit Idées : /idea trouve des idées d'applis et de logiciels par plateforme (Android, iOS, PC, web, extension, jeu, IA, bot…) et les transforme en cahier des charges.",
+  "author": { "name": "scalariapp-byte" },
+  "repository": "https://github.com/scalariapp-byte/Skills-Claude-"
+}
