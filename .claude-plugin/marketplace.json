@@ -1,0 +1,11 @@
+{
+  "name": "scalari-skills",
+  "owner": { "name": "scalariapp-byte" },
+  "plugins": [
+    {
+      "name": "android-appli",
+      "source": "./",
+      "description": "Release, vérification, audits permissions et sécurité, captures d'écran, aide intégrée pour une appli Android."
+    }
+  ]
+}
