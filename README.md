@@ -21,6 +21,12 @@ Windows (PowerShell) :
 $env:KIT='android'; irm https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.ps1 | iex
 ```
 
+**Android et iOS** (appli Claude, onglet Code, sur le dépôt de votre projet) : envoyez ce message à Claude.
+```
+Installe le Kit Appli Android dans ce dépôt : lance curl -fsSL https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.sh | bash -s -- android puis commit et pousse le dossier .claude/skills.
+```
+Le kit est alors enregistré dans le dépôt et disponible dans chaque nouvelle session.
+
 Relancez Claude Code puis tapez `/`. Relancer la même commande met les skills à jour.
 
 **Comme plugin Claude Code** (autre méthode) :
