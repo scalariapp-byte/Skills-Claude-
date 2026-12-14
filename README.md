@@ -53,6 +53,10 @@ Pour développer et publier une appli Android (Kotlin, Jetpack Compose), écrit 
 | `/audit-securite-fichiers` | Audit ciblé : archives, Wi-Fi, coffre, mises à jour, vie privée | `/audit-securite-fichiers diff` |
 | `/captures` | Captures d'écran Roborazzi pour le README, le site ou le Play Store | `/captures site` |
 | `/aide-integree` | Met à jour l'écran Aide de l'appli et le README | `/aide-integree depuis v1.28.0` |
+| `/traduction` | Sort les textes en dur vers `strings.xml` et traduit l'appli | `/traduction en es` |
+| `/play-store` | Fiche Google Play, confidentialité, sécurité des données, déclarations, AAB | `/play-store fiche` |
+| `/perf-android` | Démarrage, listes Compose, thread principal, mémoire, batterie, taille de l'APK | `/perf-android listes` |
+| `/accessibilite` | TalkBack, contrastes, zones tactiles, texte agrandi | `/accessibilite audit` |
 
 ## Kit Site Éco
 
