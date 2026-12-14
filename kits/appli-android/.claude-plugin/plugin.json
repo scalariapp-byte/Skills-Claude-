@@ -1,0 +1,7 @@
+{
+  "name": "appli-android",
+  "version": "1.0.0",
+  "description": "Kit Appli Android : skills Claude Code pour développer et publier une appli Android (Kotlin, Jetpack Compose) : release, vérification, audits, captures, aide intégrée.",
+  "author": { "name": "scalariapp-byte" },
+  "repository": "https://github.com/scalariapp-byte/Skills-Claude-"
+}

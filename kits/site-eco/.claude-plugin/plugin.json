@@ -1,0 +1,7 @@
+{
+  "name": "site-eco",
+  "version": "1.0.0",
+  "description": "Kit Site Éco : faire évoluer un site statique avec Claude Code en dépensant le moins de tokens possible (/eco, /appli, /tuto, /style, /fix, /publier, /question).",
+  "author": { "name": "scalariapp-byte" },
+  "repository": "https://github.com/scalariapp-byte/Skills-Claude-"
+}

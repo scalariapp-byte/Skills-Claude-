@@ -1,6 +1,38 @@
-# Kit Appli Android — skills Claude Code
+# Skills Claude Code — deux kits
 
-Commandes [Claude Code](https://claude.com/claude-code) pour développer et publier une appli Android (Kotlin, Jetpack Compose), écrites pour le [Gestionnaire de fichiers](https://github.com/scalariapp-byte/Gestionnaire-de-fichiers-android).
+## Installer en une commande
+
+À lancer dans le dossier de votre projet (ajoutez `--global` pour tous vos projets).
+
+**Kit Appli Android**
+```bash
+curl -fsSL https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.sh | bash -s -- android
+```
+
+**Kit Site Éco**
+```bash
+curl -fsSL https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.sh | bash -s -- site
+```
+
+**Les deux** : remplacez `android` par `tout`.
+
+Windows (PowerShell) :
+```powershell
+$env:KIT='android'; irm https://raw.githubusercontent.com/scalariapp-byte/Skills-Claude-/main/install.ps1 | iex
+```
+
+Relancez Claude Code puis tapez `/`. Relancer la même commande met les skills à jour.
+
+**Comme plugin Claude Code** (autre méthode) :
+```
+/plugin marketplace add scalariapp-byte/Skills-Claude-
+/plugin install appli-android@scalari-skills
+```
+(`site-eco@scalari-skills` pour l'autre kit ; les commandes s'appellent alors `/appli-android:release`, etc.)
+
+## Kit Appli Android
+
+Pour développer et publier une appli Android (Kotlin, Jetpack Compose), écrit pour le [Gestionnaire de fichiers](https://github.com/scalariapp-byte/Gestionnaire-de-fichiers-android).
 
 | Commande | Rôle | Exemple |
 |---|---|---|
@@ -11,22 +43,24 @@ Commandes [Claude Code](https://claude.com/claude-code) pour développer et publ
 | `/captures` | Captures d'écran Roborazzi pour le README, le site ou le Play Store | `/captures site` |
 | `/aide-integree` | Met à jour l'écran Aide de l'appli et le README | `/aide-integree depuis v1.28.0` |
 
-## Installer
+## Kit Site Éco
 
-**Comme plugin** (mises à jour faciles) — dans Claude Code :
+Pour faire évoluer un site statique avec Claude Code en dépensant le moins de tokens possible. Écrit pour [MyBlackWhite](https://scalariapp-byte.github.io) : adaptez le « Mémo projet » de `/eco` à votre site.
 
-```
-/plugin marketplace add scalariapp-byte/Skills-Claude-
-/plugin install android-appli@scalari-skills
-```
-
-Les commandes s'appellent alors `/android-appli:release`, etc.
-
-**Par copie** — copiez le dossier `skills/` dans `.claude/skills/` de votre projet (ou dans `~/.claude/skills/` pour tous vos projets), puis tapez `/`.
+| Commande | Rôle | Exemple |
+|---|---|---|
+| `/eco` | Mode économie : réponses courtes, plus petite modif, lecture ciblée | `/eco` |
+| `/appli` | Ajoute une appli : liste, page dédiée, sitemap | `/appli Bloc-notes : appli Android` |
+| `/tuto` | Écrit un tuto pas à pas et l'ajoute à la liste | `/tuto installer un APK` |
+| `/style` | Change l'apparence en respectant le design | `/style boutons plus arrondis` |
+| `/fix` | Corrige un bug avec la plus petite modif | `/fix le bouton déborde sur mobile` |
+| `/publier` | Prépare une pull request prête à fusionner | `/publier` |
+| `/question` | Répond sans toucher au code | `/question combien d'applis ?` |
 
 ## Structure
 
 ```
-.claude-plugin/   plugin.json, marketplace.json
-skills/<nom>/SKILL.md
+install.sh, install.ps1          installation en une commande
+.claude-plugin/marketplace.json  les deux kits comme plugins
+kits/<kit>/skills/<nom>/SKILL.md
 ```

@@ -3,9 +3,14 @@
   "owner": { "name": "scalariapp-byte" },
   "plugins": [
     {
-      "name": "android-appli",
-      "source": "./",
-      "description": "Release, vérification, audits permissions et sécurité, captures d'écran, aide intégrée pour une appli Android."
+      "name": "site-eco",
+      "source": "./kits/site-eco",
+      "description": "Kit Site Éco : /eco, /appli, /tuto, /style, /fix, /publier, /question."
+    },
+    {
+      "name": "appli-android",
+      "source": "./kits/appli-android",
+      "description": "Kit Appli Android : /release, /verif-android, /audit-permissions, /audit-securite-fichiers, /captures, /aide-integree."
     }
   ]
 }
