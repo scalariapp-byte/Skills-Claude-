@@ -96,3 +96,7 @@ install.sh, install.ps1          installation en une commande
 .claude-plugin/marketplace.json  les deux kits comme plugins
 kits/<kit>/skills/<nom>/SKILL.md
 ```
+
+## Licence
+
+[Licence d'usage personnel MyBlackWhite](LICENSE) : vous pouvez installer et utiliser ces skills dans vos projets (ce que vous créez avec reste à vous), mais pas les republier, les revendre ni en publier une version modifiée sans autorisation.
