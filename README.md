@@ -1,4 +1,4 @@
-# Skills Claude Code — appli Android
+# Kit Appli Android — skills Claude Code
 
 Commandes [Claude Code](https://claude.com/claude-code) pour développer et publier une appli Android (Kotlin, Jetpack Compose), écrites pour le [Gestionnaire de fichiers](https://github.com/scalariapp-byte/Gestionnaire-de-fichiers-android).
 
